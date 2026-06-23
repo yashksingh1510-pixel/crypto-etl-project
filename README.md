@@ -40,7 +40,7 @@ CoinGecko API --> Extract (Python) --> Transform/Clean (pandas) --> Load (Postgr
 
 ## Dashboard
 
-Live Tableau Dashboard: ADD YOUR PUBLISHED TABLEAU PUBLIC LINK HERE
+Live Tableau Dashboard: https://public.tableau.com/app/profile/yashkumar.singh2638/viz/CryptoMarketMonitoringDashboard/CrytoMonitoring
 
 ## Setup and Usage
 
